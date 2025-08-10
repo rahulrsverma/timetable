@@ -1,13 +1,64 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Light mode */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.light h1,
+.light label,
+.light .ant-form-item-label > label {
+  color: #000000;
+}
+
+.light button {
+  background-color: #f0f0f0;
+  color: #000000;
+  border: 1px solid #ccc;
+}
+
+.light button:hover {
+  background-color: #e6e6e6;
+}
+
+/* Dark mode */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.dark h1,
+.dark label,
+.dark .ant-form-item-label > label {
+  color: #ffffff;
+}
+
+.dark button {
+  background-color: #333;
+  color: #ffffff;
+  border: 1px solid #555;
+}
+
+.dark button:hover {
+  background-color: #444;
+}
+
+/* Table theme handling */
+.light .ant-table {
+  background-color: #ffffff;
+}
+
+.dark .ant-table {
+  background-color: #1f1f1f;
+  color: #ffffff;
+}
+
+.dark .ant-table-thead > tr > th {
+  background-color: #2a2a2a;
+  color: #ffffff;
 }
